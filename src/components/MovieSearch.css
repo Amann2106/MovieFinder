@@ -1,0 +1,68 @@
+body {
+    margin: 10;
+    min-height: 100vh;
+    background-image: url(cosmos.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.app-container {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+    background: transparent;
+    color: rgb(192, 155, 109);
+}
+
+.title {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.search-box input {
+    width: 300px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+#btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.movie-grid {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.movie-card {
+    background: #ffff;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.movie-card img {
+    width: 150px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.message {
+    margin-top: 20px;
+    font-size: 18px;
+    color: red;
+}
